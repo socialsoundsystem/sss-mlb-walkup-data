@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "source": "socialsoundsystem.com",
-  "dataAsOf": "2026-11-29",
+  "dataAsOf": "2026-11-30",
   "stats": {
-    "totalEntries": 215,
-    "uniquePlayers": 200,
-    "teamsWithData": 10,
+    "totalEntries": 194,
+    "uniquePlayers": 180,
+    "teamsWithData": 9,
     "emptyTeams": [
       "astros",
       "athletics",
@@ -21,6 +21,7 @@
       "padres",
       "phillies",
       "pirates",
+      "rangers",
       "redsox",
       "reds",
       "royals",
@@ -41,7 +42,7 @@
       "id": "2a1o6ZejUi8U3wzzOtCOYw",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734640a26eb27649006be29a94",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "VaughnGrissom",
@@ -54,7 +55,7 @@
       "id": "5O4erNlJ74PIF6kGol1ZrC",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731c40418d1c37d727e8e91b04",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TylerHeineman",
@@ -67,7 +68,7 @@
       "id": "2id8E4WvczfKHB4LHI7Np3",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732614c295a38ee782d093aa09",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JaceJung",
@@ -80,7 +81,7 @@
       "id": "65DbTqJKhbwqYbZ1Okr0rc",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27390958927fbba47a62c3e63f8",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "YuseiKikuchi",
@@ -93,7 +94,7 @@
       "id": "0ct6r3EGTcMLPtrXHDvVjc",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2730ae4f4d42e4a09f3a29f64ad",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JoshLowe",
@@ -106,7 +107,7 @@
       "id": "6rLQZW36LaEUGWl3sWTg7v",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734d44b7f4fc30e8522d411bbe",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "WadeMeckler",
@@ -119,7 +120,7 @@
       "id": "2hVtGnJeHOo0EqjzYXNFg5",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ac271e5d670e92c42bf99237",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ZachNeto",
@@ -132,7 +133,7 @@
       "id": "63BcfK6YAzJYeISaTPr6IO",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273639fea4197e676cfe9512e04",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "OswaldPeraza",
@@ -145,7 +146,7 @@
       "id": "31i56LZnwE6uSu3exoHjtB",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "OswaldPeraza",
@@ -158,7 +159,7 @@
       "id": "2TxaCZl95n1ng6faK3MHnm",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738b412951ce7b4c213271b80f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GraysonRodriguez",
@@ -171,7 +172,7 @@
       "id": "7j7ud2oFTJ8BjmeI8bjkQm",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27317dccb67fb0eb5b395316062",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TaylerSaucedo",
@@ -184,7 +185,7 @@
       "id": "5oyUurs28XRagLa8lgm6V3",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273960f85083694374211bb2cab",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JoseSiri",
@@ -197,7 +198,7 @@
       "id": "0UFSU9k3EvLRyTdzW5BzGb",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273376bc63e136dbcb7eeab00c6",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MikeTrout",
@@ -210,7 +211,7 @@
       "id": "4A8cWXxKfIL3lAyUDzXbCF",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734c6aab6e1bf158b673188df3",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RyanWatson",
@@ -223,7 +224,7 @@
       "id": "2ohg3J8GfQ0Sa3hiJKOhlO",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273268e515d955ab306f0923e46",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JoshuaBáez",
@@ -236,7 +237,7 @@
       "id": "5YJ4BVvTFmVCxUyhKejHfR",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27372b621a4c23f797307d35f11",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "LeoBernal",
@@ -249,7 +250,7 @@
       "id": "79ZQSaNEXX2c4pVh7NN8US",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273a471490ae445dcecd465615b",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JustinBruihl",
@@ -262,7 +263,7 @@
       "id": "4Yqy0GpeDEXLibWJCZyQew",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fc30908354ee3be55dc6feb2",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AlecBurleson",
@@ -275,7 +276,7 @@
       "id": "0GRT9P0kiULOW4VDDVROfk",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f73aa4c0f4c4ffa7ddd77b6e",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "NathanChurch",
@@ -288,7 +289,7 @@
       "id": "0pNizrRmvu5S16fH6ccm0v",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273431f2ecc6ec9196cc6c9acd0",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JimmyCrooks",
@@ -301,7 +302,7 @@
       "id": "3BzlZAqfnZDjv1F5CLlpHx",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738f4d24124c0d5b6f413d9624",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "HunterDobbins",
@@ -314,7 +315,7 @@
       "id": "54r8LbjbkteZinSu6REzY7",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734fefb530393b80c369dda562",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JoséFermín",
@@ -327,7 +328,7 @@
       "id": "3h5T5JypYU7huFiVYhv1dr",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27321deb742375f88edfb2e7368",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RyanFernandez",
@@ -340,7 +341,7 @@
       "id": "3Do9OaGPLuacYx0W3DqSQj",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733aab1b1f5e53fb9921416c04",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RichardFitts",
@@ -353,7 +354,7 @@
       "id": "2zT5npcA5n2RhhnBiWg3zo",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736f50b3400595b123a916e0dc",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GordonGraceffo",
@@ -366,7 +367,7 @@
       "id": "27mgDrExPa3obPAYXd3yQg",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736ca5c90113b30c3c43ffb8f4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "IvánHerrera",
@@ -379,7 +380,7 @@
       "id": "5GZ4tx6VZxM7V4IQtSJFyx",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fc8563c0dc75d79e73c2dca0",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "IvánHerrera",
@@ -392,7 +393,7 @@
       "id": "33ZXjLCpiINn8eQIDYEPTD",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733789f564b75140c1fd2228cc",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CooperHjerpe",
@@ -405,7 +406,7 @@
       "id": "1OVbFAwbXXPKKMlLq8tKbW",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731ad345f131d9aeb505974e86",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BlazeJordan",
@@ -418,7 +419,7 @@
       "id": "2NAZcL9tLUkdMMb5v3xFVG",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d1af058e277fef0c00b6aa4b",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KyleLeahy",
@@ -431,7 +432,7 @@
       "id": "7qdUh781Z0x7ytrnKtPmaq",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735d964dfdc8e10d7e6cd6162b",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MatthewLiberatore",
@@ -444,7 +445,7 @@
       "id": "3SWqGa1J0M7hSBUDM0KePD",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c469e75608b59994c1c422be",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "QuinnMathews",
@@ -457,7 +458,7 @@
       "id": "5TRPicyLGbAF2LGBFbHGvO",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BrycenMautz",
@@ -470,7 +471,7 @@
       "id": "2HbKqm4o0w5wEeEFXm2sD4",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d28d2ebdedb220e479743797",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MichaelMcGreevy",
@@ -483,7 +484,7 @@
       "id": "5UWwZ5lm5PKu6eKsHAGxOk",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734bc9bcdbdc9ac34e37d8b6bb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RileyO'Brien",
@@ -496,7 +497,7 @@
       "id": "661wc0CTq5MbppEG6zYP5n",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cfae92bfa188457b4bee0055",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "PedroPagés",
@@ -509,7 +510,7 @@
       "id": "1AKXrejQiFURJnr9UKIjDb",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273070cb0c8bdcafaff35355ae5",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AndrePallante",
@@ -522,7 +523,7 @@
       "id": "1hc31O4qhv2tnSnW1290KC",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273150d704ba401da31dd3ff91f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EversonPereira",
@@ -535,7 +536,7 @@
       "id": "6V3cLbC6pKgn2vQkqkykhi",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c3adba49ab595b7a6e6d1f2c",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CésarPrieto",
@@ -548,7 +549,7 @@
       "id": "3sK8wGT43QFpWrvNQsrQya",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EduardoRivera",
@@ -561,7 +562,7 @@
       "id": "6uD3PAU7twkPP4o13w49R4",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273769b161844bef4f5f8c9719f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ThomasSaggese",
@@ -574,7 +575,7 @@
       "id": "1TfqLAPs4K3s2rJMoCokcS",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b3994c94dfb241923664bb4d",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "VictorScott II",
@@ -587,7 +588,7 @@
       "id": "2MjXWroB9wlTG2kqv3avfS",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273422237a4122460c2fa99c135",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "VictorScott II",
@@ -600,7 +601,7 @@
       "id": "1Hv1VTm8zeOeybub15mA2R",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735e25e034e25258b356774c79",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GeorgeSoriano",
@@ -613,7 +614,7 @@
       "id": "0BVeuA1uuuket3SOadIDKm",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737a5a4ad729608e7fd8cdd7ba",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BryanTorres",
@@ -626,7 +627,7 @@
       "id": "1Xr3x1zElsBYlFzTvS60c8",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739ebaeb99d8a1ada6683b12ea",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BryanTorres",
@@ -639,7 +640,7 @@
       "id": "47BBI51FKFwOMlIiX6m8ya",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732160c02bc56f192df0f4986b",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JordanWalker",
@@ -652,7 +653,7 @@
       "id": "3kgQ1kJC1WkuYVJuNJHPGA",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273434f4eeb4231f6f4862cafd4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JJWetherholt",
@@ -665,7 +666,7 @@
       "id": "73HaBYHGkb2uYTvRmKaf4u",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c1cef39342ebe2bf36a98017",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MasynWinn",
@@ -678,7 +679,7 @@
       "id": "6JZYMxvcoeLD4IifJPvDux",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273eb15b69407230b713423d3cb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CadeWinquest",
@@ -691,7 +692,7 @@
       "id": "0lvhEsN1zkMzfp2M1o17yy",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2730436e7b2f1dc434862bb8354",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MookieBetts",
@@ -704,7 +705,7 @@
       "id": "6c6WmIHcHlhccEwSFBhzNa",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734b9f1fe8e25964302c5752b2",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MookieBetts",
@@ -717,7 +718,7 @@
       "id": "0Ss50OU9tCozI7JIywkv14",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e647a3be0956a5d9769f0444",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AlexCall",
@@ -730,7 +731,7 @@
       "id": "2C0CRs9cwkD8VABHxrBkEd",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394b79af76d3e032dc9ee87ee",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EdwinDíaz",
@@ -743,7 +744,7 @@
       "id": "4TuNI3WEMyLQAKRMJmcQdA",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734e84fbb29ea637c12cca5cb4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TommyEdman",
@@ -756,7 +757,7 @@
       "id": "6uBhi9gBXWjanegOb2Phh0",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b993cba8ff7d0a8e9ee18d46",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "HunterFeduccia",
@@ -769,7 +770,7 @@
       "id": "2wGSgTmgSF3xjRrHkTc25R",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b1d860ab1ba847e778b2796d",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "FreddieFreeman",
@@ -782,7 +783,7 @@
       "id": "0Dl00EZBJHkkdsSZIBK8Sb",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c86fdfc227d346db14824373",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TeoscarHernández",
@@ -795,7 +796,7 @@
       "id": "089AiC3OJrIialClf4x86B",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b3294ce90d7ffab2cf1ded01",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TeoscarHernández",
@@ -808,7 +809,7 @@
       "id": "2xcHJ5YpRL7wgSfsBnIktB",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273a5e45cc0dc2afb858f861736",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KyleHurt",
@@ -821,7 +822,7 @@
       "id": "7JkZ2hQdDonRURJjlMuh8q",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27338b92df39be851a091a886de",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "LandonKnack",
@@ -834,7 +835,7 @@
       "id": "3jDdpx9PMlfMBS5tOBHFm9",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301841d493ec3808242042c0f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RoyceLewis",
@@ -847,7 +848,7 @@
       "id": "4EWCNWgDS8707fNSZ1oaA5",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273346d77e155d854735410ed18",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MaxMuncy",
@@ -860,7 +861,7 @@
       "id": "4Sb8neYCkT7lyMIo2kOOEC",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738337dd45f445c35f7292a81e",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MaxMuncy",
@@ -873,7 +874,7 @@
       "id": "1Tip6R4swhC7E6hgILBjrE",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273136d46f65c783bd9742dfc6d",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ShoheiOhtani",
@@ -886,7 +887,7 @@
       "id": "4NTWZqvfQTlOMitlVn6tew",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737a9205f3712b2bd1b98198dc",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EmmetSheehan",
@@ -899,7 +900,7 @@
       "id": "6jXPZid0KLorvgIDP6TiSo",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27390c9072fbd484299e0f624ca",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "WillSmith",
@@ -912,7 +913,7 @@
       "id": "4xhsWYTOGcal8zt0J161CU",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733a5390aae0708eefa335b4bf",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GavinStone",
@@ -925,7 +926,7 @@
       "id": "18URo35acNKRTHfEdjTcGn",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e45161990e83649071399525",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KyleTucker",
@@ -938,7 +939,7 @@
       "id": "5259GVdvIOBkcqo6L2i9qw",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735888e780b74d9b57ed6527ed",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "YoshinobuYamamoto",
@@ -951,7 +952,7 @@
       "id": "0BzJRQvAUV9KzzBqo3bMCZ",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fbe1d14e4b7533b72cffd719",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "WillyAdames",
@@ -964,7 +965,7 @@
       "id": "4zTSSrtsaVVjT3RZKQ1Gqn",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733242fdd0d5f5c1dfe49ce924",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "HarrisonBader",
@@ -977,7 +978,7 @@
       "id": "14QD03EDD6abanZ655Jx0H",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "HaydenBirdsong",
@@ -990,7 +991,7 @@
       "id": "3I09LQbHS3NSU46Ly3tPpR",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c572c7ba35dcbacfacd3971c",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MattChapman",
@@ -1003,7 +1004,7 @@
       "id": "4BLk7nyb2mxBZZaUnUst6G",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734b3b9643a5f7285e0da42161",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JonahCox",
@@ -1016,7 +1017,7 @@
       "id": "5Ev3sAE6AN0baPJKe3vcy1",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27372616215eb4c30c5a9af9031",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CamiloDoval",
@@ -1029,7 +1030,7 @@
       "id": "1uWves4S89RPNHMMM28H0x",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27366839b4a8e991d61ab59652d",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BryceEldridge",
@@ -1042,7 +1043,7 @@
       "id": "0IlYvLvA257FhOau31pOK8",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733063a4b9290f7419622ff231",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "DrewGilbert",
@@ -1055,7 +1056,7 @@
       "id": "5ZAMlvo6ZUjVRZOGu2bJib",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27399f0c412a5d80626ae972cf4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "SamHentges",
@@ -1068,7 +1069,7 @@
       "id": "4aou5BwOCw67IRqTfw5Qta",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273a784bd7f2cebf874cfa7a651",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AdrianHouser",
@@ -1081,7 +1082,7 @@
       "id": "6J0AjzrYsPZrQtw6IjErhy",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27361834aa14b97a7d9c693134f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "Jung HooLee",
@@ -1094,7 +1095,7 @@
       "id": "1GlxX9GIiWDlOMhn3Ghldf",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273af4553ebde7838de766a472e",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MarceloMayer",
@@ -1107,7 +1108,7 @@
       "id": "6PhRhocBXP4y7NpciGmzra",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739b4a2665bec0fc42d55a1215",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TrevorMcDonald",
@@ -1120,7 +1121,7 @@
       "id": "0SW6NfA6MTCC6OWNt6SAkV",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733173b49224c2da42444570c6",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AnthonyMolina",
@@ -1133,7 +1134,7 @@
       "id": "6VQ2fI8goSX8mpSvytXkXR",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739b9eb783c20af41d7011f9c2",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JoelPeguero",
@@ -1146,7 +1147,7 @@
       "id": "6GJd6DkNEIsZf2tbRRkpbk",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273214387d52fb7a283c4df619b",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JesusRodriguez",
@@ -1159,7 +1160,7 @@
       "id": "2oeyvFG0mFFDHUxhPVObNk",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273abebca5919b3af8e5b189ff9",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RandyRodríguez",
@@ -1172,7 +1173,7 @@
       "id": "1X1DWw2pcNZ8zSub3uhlNz",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27344287246ea331e6f7b0ef8a9",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "LandenRoupp",
@@ -1185,7 +1186,7 @@
       "id": "6fhgO6p9DsTyHqPctyzDkV",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273664369d876deb40cedc5cffa",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CaseySchmitt",
@@ -1198,7 +1199,7 @@
       "id": "4ea9w8c4ROqiZpJVhfBA3m",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273caca74e1aa8e32cd44bb5c8f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "DylanSmith",
@@ -1211,7 +1212,7 @@
       "id": "3XQY8kDjI8LARMIC9xkxQk",
       "artworkUrl": "https://i.scdn.co/image/fade577145599daff924bb7b28386a84f67bd1db",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "DanielSusac",
@@ -1224,7 +1225,7 @@
       "id": "6mtjo5kIHKlboGE84lf1FJ",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fe125b32fcf094fa625dbdae",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BladeTidwell",
@@ -1237,7 +1238,7 @@
       "id": "7J0GgWPMf5OTSJK6uXxFe0",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739408342067e2ff50d69a3c98",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CarsonWhisenhunt",
@@ -1245,12 +1246,12 @@
       "mlbId": "687931",
       "s": "DEVIL YOU KNOW",
       "a": "Tyler Braden",
-      "spotifyUrl": "https://open.spotify.com/track/7nbAWldYW0XcfYUsB2fQIl",
+      "spotifyUrl": "https://open.spotify.com/track/6tWGe6nvXFWT0KhGCXM89q",
       "p": "",
-      "id": "7nbAWldYW0XcfYUsB2fQIl",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ec5e578771c700fe7c36617d",
+      "id": "6tWGe6nvXFWT0KhGCXM89q",
+      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2730a882b5fca953251a9aaff1f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KeatonWinn",
@@ -1263,7 +1264,7 @@
       "id": "5tORtBzHUAnNrIw5Ql3kHZ",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736c63e782b91ba2fe04f40fe6",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "SandyAlcantara",
@@ -1276,7 +1277,7 @@
       "id": "4yZI69ElgxddAUGNJjzc0j",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732122caf65fe96e3ee79d742e",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AnthonyBender",
@@ -1289,7 +1290,7 @@
       "id": "1XxUDJp9zsjd6tBSvE3la4",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27391c500e5ce12058cf4c569c6",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GriffinConine",
@@ -1302,7 +1303,7 @@
       "id": "2MA6YoaFF7fnWqkuOAWjUg",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273712701c5e263efc8726b1464",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "XavierEdwards",
@@ -1315,7 +1316,7 @@
       "id": "0bkV1iQHSxBaksUqgEkcbc",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27304481c826dd292e5e4983b3f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RyanGusto",
@@ -1328,7 +1329,7 @@
       "id": "4cZHdXh4bvtDripgwzwO81",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e9ae362d2659143977466b13",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RonnyHenriquez",
@@ -1341,7 +1342,7 @@
       "id": "6LAE0cwzbk9Gr1uexKnA2B",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b38a36ba3f00c58ab9527df7",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "HeribertoHernández",
@@ -1354,7 +1355,7 @@
       "id": "1dftE4cOipKIrU94LyKWZf",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f6ced4d0e737afc5d9654b0f",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JansonJunk",
@@ -1367,7 +1368,7 @@
       "id": "215wUTQQUo2PElJFEFoB0d",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731b2a9188ac775e16998eb78d",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "OttoLopez",
@@ -1380,7 +1381,7 @@
       "id": "0UFSU9k3EvLRyTdzW5BzGb",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273376bc63e136dbcb7eeab00c6",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "OttoLopez",
@@ -1393,7 +1394,7 @@
       "id": "3oN3f5utpgU6XxKTg4MmDs",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273a447e5792ca5bbc4c92abf69",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AdamMazur",
@@ -1406,7 +1407,7 @@
       "id": "1kVYXfxTWSftIZtmYr6yH8",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2730a40f8bf654154cb992ac870",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AndrewNardi",
@@ -1419,7 +1420,7 @@
       "id": "5UWwZ5lm5PKu6eKsHAGxOk",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734bc9bcdbdc9ac34e37d8b6bb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EuryPérez",
@@ -1432,7 +1433,7 @@
       "id": "6NSMQFKgjpQb0KkjMDYIK0",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739bf23abed0a1e730a90d3490",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EuryPérez",
@@ -1445,7 +1446,7 @@
       "id": "2v9Ag8lh0B21ulpLyh9Wvo",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273981f64e23737634128da1002",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TylerPhillips",
@@ -1458,7 +1459,7 @@
       "id": "7Gs3otHnZDq514kFHf0nx7",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2730a6f4e78a01fd779ebaace83",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AgustínRamírez",
@@ -1471,7 +1472,7 @@
       "id": "08u6OiZL942XUl6lULfH8r",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273962e6d1a1d98cc28be0edd40",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EsteuryRuiz",
@@ -1484,7 +1485,20 @@
       "id": "0sBubIMpgUJ0HvKnazilEA",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737d8587420b475a1cff51fb94",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
+    },
+    {
+      "n": "GarySánchez",
+      "t": "marlins",
+      "mlbId": "596142",
+      "s": "La Gozadera (feat. Marc Anthony)",
+      "a": "Gente De Zona",
+      "spotifyUrl": "https://open.spotify.com/track/0OMRAvrtLWE2TvcXorRiB9",
+      "p": "",
+      "id": "0OMRAvrtLWE2TvcXorRiB9",
+      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731e3b9d4d53e0ac334cd9eec4",
+      "src": "mlb.com",
+      "upd": "2026-11-30"
     },
     {
       "n": "JavierSanoja",
@@ -1497,7 +1511,7 @@
       "id": "5YFKPBVm78Dqtxwmi0rg1Z",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273604e732de0b9685114cf7022",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JavierSanoja",
@@ -1510,7 +1524,7 @@
       "id": "46Ii3D5jp8tFRvLXajPrcP",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b7729c5953c437756d0b99a8",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KyleStowers",
@@ -1523,7 +1537,7 @@
       "id": "0doGyGo63mbdYn7gQcTSx4",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273083c9d7471488167041a6c00",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "FranciscoAlvarez",
@@ -1536,7 +1550,7 @@
       "id": "4BOxB6wZy7oMEWxyZMkjVv",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731ac4273f11642af60ff967f9",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BoBichette",
@@ -1549,7 +1563,7 @@
       "id": "4pR4oQJULf7FDB54TleMyH",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273246d64caed75a28f48f31bfb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ReedGarrett",
@@ -1562,7 +1576,7 @@
       "id": "3z9AA2p7kCDX8Ds8Donb7l",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739550e26961358efe32cd89ac",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "PaulGoldschmidt",
@@ -1575,7 +1589,7 @@
       "id": "0bAWhaY0GaTtAOaLWZbdyQ",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27392e7b0b7e4b6e24f0114b261",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "FranciscoLindor",
@@ -1588,7 +1602,7 @@
       "id": "745H5CctFr12Mo7cqa1BMH",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731a5b6271ae1c8497df20916e",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "FranciscoLindor",
@@ -1601,7 +1615,7 @@
       "id": "7tqhbajSfrz2F7E1Z75ASX",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739173e50e99bdea2400222f02",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "SeanManaea",
@@ -1614,7 +1628,7 @@
       "id": "1ko2lVN0vKGUl9zrU0qSlT",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273472fbc1d5743c7d3c75b9ec0",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RonnyMauricio",
@@ -1627,7 +1641,7 @@
       "id": "5elf7rWt5uFffJvluUfwon",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ca90813d9dffe29a5be25500",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "NolanMcLean",
@@ -1640,7 +1654,7 @@
       "id": "5scSQflwXhtc2lbyOlGA3s",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f5ee979efe6166b3b1dfdd5c",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TylorMegill",
@@ -1653,7 +1667,7 @@
       "id": "27mgDrExPa3obPAYXd3yQg",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736ca5c90113b30c3c43ffb8f4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TobiasMyers",
@@ -1661,12 +1675,12 @@
       "mlbId": "668964",
       "s": "Livin' It Up",
       "a": "Ja Rule",
-      "spotifyUrl": "https://open.spotify.com/track/4ToZV7r72wSbVrljaLSp13",
+      "spotifyUrl": "https://open.spotify.com/track/68ZXSfqZbAVgObLCt8Gvbi",
       "p": "",
-      "id": "4ToZV7r72wSbVrljaLSp13",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734e351086ebd36cebf0e5afc7",
+      "id": "68ZXSfqZbAVgObLCt8Gvbi",
+      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27398590fd341411b3ba27d0554",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JorgePolanco",
@@ -1679,7 +1693,7 @@
       "id": "69XMmMDUDJRBjslAABwKzl",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732c60df4c3c454fcdbfc1ad79",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ChristianScott",
@@ -1692,7 +1706,7 @@
       "id": "393MDhe62s8hbH8ETrlxe5",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27359e842b6a3566a141f27f815",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MarcusSemien",
@@ -1705,7 +1719,7 @@
       "id": "3TQqfBwoc8Co8DsmVmw424",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ef4a493ba7d2017ff53d6a0e",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KodaiSenga",
@@ -1718,7 +1732,7 @@
       "id": "3BovdzfaX4jb5KFQwoPfAw",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TarikSkubal",
@@ -1731,7 +1745,7 @@
       "id": "37jTPJgwCCmIGMPB45jrPV",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27316667761b90f600c1d7b08e6",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JuanSoto",
@@ -1744,7 +1758,7 @@
       "id": "21vHk583nlNXmTU8B6UGj0",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273feedef770924306805b4dceb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "LuisTorrens",
@@ -1757,7 +1771,7 @@
       "id": "2NMjggapJcXXM7WccGEBUO",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GusVarland",
@@ -1770,7 +1784,7 @@
       "id": "0pIiCv0GdhtsOjCJ5Y7zHj",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273588c08dcded5bc5a1c99aa71",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MarkVientos",
@@ -1783,7 +1797,7 @@
       "id": "7KGHenqXZofXNm5MKDbT3J",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fe9d3ab9adb1d3b59835b81c",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "DevinWilliams",
@@ -1796,7 +1810,7 @@
       "id": "39aWy3TkxeE0MGo3u0Fy2v",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734a091c227f04f84d710df3f5",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JaredYoung",
@@ -1809,306 +1823,7 @@
       "id": "0Epl79nHvdyTdZRAiWpJah",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27359e842b6a3566a141f27f815",
       "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "CodyBradford",
-      "t": "rangers",
-      "mlbId": "674003",
-      "s": "no longer bound",
-      "a": "Forrest Frank",
-      "spotifyUrl": "https://open.spotify.com/track/7anCH1IPfW8Jsjhw5ZViuN",
-      "p": "",
-      "id": "7anCH1IPfW8Jsjhw5ZViuN",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273dbcdfcf727f924f476bda1b2",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "JakeBurger",
-      "t": "rangers",
-      "mlbId": "669394",
-      "s": "Back On My BS",
-      "a": "BigXthaPlug",
-      "spotifyUrl": "https://open.spotify.com/track/7hrFCoyWwKep7qp1lP4oga",
-      "p": "",
-      "id": "7hrFCoyWwKep7qp1lP4oga",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273534fd3024635a126465c9449",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "JakeBurger",
-      "t": "rangers",
-      "mlbId": "669394",
-      "s": "Family Tradition",
-      "a": "Hank Williams, Jr.",
-      "spotifyUrl": "https://open.spotify.com/track/73ZTWCuwudUVvvWipRnQnQ",
-      "p": "",
-      "id": "73ZTWCuwudUVvvWipRnQnQ",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736f27df1fe7aa9ea757be6a1c",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "EvanCarter",
-      "t": "rangers",
-      "mlbId": "694497",
-      "s": "Jesus Walks",
-      "a": "Kanye West",
-      "spotifyUrl": "https://open.spotify.com/track/5g1vtHqi9uV7xtYeCcFOBx",
-      "p": "",
-      "id": "5g1vtHqi9uV7xtYeCcFOBx",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27325b055377757b3cdd6f26b78",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "GavinCollyer",
-      "t": "rangers",
-      "mlbId": "686560",
-      "s": "Let's Go",
-      "a": "Key Glock",
-      "spotifyUrl": "https://open.spotify.com/track/5GCU2LJWPzoP8Q6nexs61z",
-      "p": "",
-      "id": "5GCU2LJWPzoP8Q6nexs61z",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739c6589cb7500fa8e6f343990",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "JoseCorniell",
-      "t": "rangers",
-      "mlbId": "692030",
-      "s": "Perros Salvajes",
-      "a": "Daddy Yankee",
-      "spotifyUrl": "https://open.spotify.com/track/4oROqjxNSBrVxrcSaW77Mc",
-      "p": "",
-      "id": "4oROqjxNSBrVxrcSaW77Mc",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27329866617908a958f41917d76",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "JacobdeGrom",
-      "t": "rangers",
-      "mlbId": "594798",
-      "s": "Simple Man",
-      "a": "Lynyrd Skynyrd",
-      "spotifyUrl": "https://open.spotify.com/track/1ju7EsSGvRybSNEsRvc7qY",
-      "p": "",
-      "id": "1ju7EsSGvRybSNEsRvc7qY",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273128450651c9f0442780d8eb8",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "EzequielDuran",
-      "t": "rangers",
-      "mlbId": "677649",
-      "s": "MLQHD",
-      "a": "Alex Zurdo, Funky, Redimi2",
-      "spotifyUrl": "https://open.spotify.com/track/5oAxXxkmmBqW1NtjzwwHVz",
-      "p": "",
-      "id": "5oAxXxkmmBqW1NtjzwwHVz",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ed9a2719f60c7e18ee01dab5",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "NathanEovaldi",
-      "t": "rangers",
-      "mlbId": "543135",
-      "s": "Come Together",
-      "a": "Gary Clark Jr., Junkie XL",
-      "spotifyUrl": "https://open.spotify.com/track/45HAjqRWiNv6mMPw4NvZrU",
-      "p": "",
-      "id": "45HAjqRWiNv6mMPw4NvZrU",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273bce034d651da4d21e43c8a19",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "CodyFreeman",
-      "t": "rangers",
-      "mlbId": "683227",
-      "s": "Yeah! (feat. Lil Jon & Ludacris)",
-      "a": "USHER",
-      "spotifyUrl": "https://open.spotify.com/track/5rb9QrpfcKFHM1EUbSIurX",
-      "p": "",
-      "id": "5rb9QrpfcKFHM1EUbSIurX",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273365b3fb800c19f7ff72602da",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "RobertGarcia",
-      "t": "rangers",
-      "mlbId": "676395",
-      "s": "Believe (feat. Justin Timberlake)",
-      "a": "Meek Mill, Justin Timberlake",
-      "spotifyUrl": "https://open.spotify.com/track/6fvqvUQr12qghH4N8gpAch",
-      "p": "",
-      "id": "6fvqvUQr12qghH4N8gpAch",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273806b15bd44691ec5e3dde908",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "MacKenzieGore",
-      "t": "rangers",
-      "mlbId": "669022",
-      "s": "Crooked Smile (feat. TLC)",
-      "a": "J. Cole",
-      "spotifyUrl": "https://open.spotify.com/track/5gFoAVTN9YlM9uJCrFZtgl",
-      "p": "",
-      "id": "5gFoAVTN9YlM9uJCrFZtgl",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c1bb124f993488cf21b269fc",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "DannyJansen",
-      "t": "rangers",
-      "mlbId": "643376",
-      "s": "I Got It (feat. Big Block)",
-      "a": "Gorilla Zoe",
-      "spotifyUrl": "https://open.spotify.com/track/6g7bQ8qabCjVQQj2giiYZZ",
-      "p": "",
-      "id": "6g7bQ8qabCjVQQj2giiYZZ",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273772aa08600bc39f778707bb1",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "JoshJung",
-      "t": "rangers",
-      "mlbId": "673962",
-      "s": "Turn This Truck Around",
-      "a": "Jordan Davis",
-      "spotifyUrl": "https://open.spotify.com/track/6Yvrv046xNsQXX3MirnO8l",
-      "p": "",
-      "id": "6Yvrv046xNsQXX3MirnO8l",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c947fa79efe86ab1107abb28",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "WyattLangford",
-      "t": "rangers",
-      "mlbId": "694671",
-      "s": "Lord Of All",
-      "a": "Crowder",
-      "spotifyUrl": "https://open.spotify.com/track/001CJF57pI6QLXivCcVc6K",
-      "p": "",
-      "id": "001CJF57pI6QLXivCcVc6K",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27392e7b0b7e4b6e24f0114b261",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "JacobLatz",
-      "t": "rangers",
-      "mlbId": "656641",
-      "s": "Mass Appeal",
-      "a": "Gang Starr",
-      "spotifyUrl": "https://open.spotify.com/track/3lGBvPUgO7MJltUnBlOpe9",
-      "p": "",
-      "id": "3lGBvPUgO7MJltUnBlOpe9",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273be9fa0b820bcd93392d4047b",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "JackLeiter",
-      "t": "rangers",
-      "mlbId": "683004",
-      "s": "Brighter",
-      "a": "RÜFÜS DU SOL",
-      "spotifyUrl": "https://open.spotify.com/track/7D5gkUVhkLbe5e8qG1NqcZ",
-      "p": "",
-      "id": "7D5gkUVhkLbe5e8qG1NqcZ",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27360e5059dcab339142d7642bb",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "AdamMacko",
-      "t": "rangers",
-      "mlbId": "671936",
-      "s": "Return of the Mack",
-      "a": "Mark Morrison",
-      "spotifyUrl": "https://open.spotify.com/track/3jDdpx9PMlfMBS5tOBHFm9",
-      "p": "",
-      "id": "3jDdpx9PMlfMBS5tOBHFm9",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27301841d493ec3808242042c0f",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "BrandonNimmo",
-      "t": "rangers",
-      "mlbId": "607043",
-      "s": "I'm So Blessed",
-      "a": "CAIN",
-      "spotifyUrl": "https://open.spotify.com/track/2C0CRs9cwkD8VABHxrBkEd",
-      "p": "",
-      "id": "2C0CRs9cwkD8VABHxrBkEd",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27394b79af76d3e032dc9ee87ee",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "AlejandroOsuna",
-      "t": "rangers",
-      "mlbId": "696030",
-      "s": "Por Mi México",
-      "a": "Lefty Sm, Santa Fe Klan",
-      "spotifyUrl": "https://open.spotify.com/track/2sUknbm8xdLQgH7wb8xcTX",
-      "p": "",
-      "id": "2sUknbm8xdLQgH7wb8xcTX",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e21d67a65c0e58205cf2cfc5",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "KumarRocker",
-      "t": "rangers",
-      "mlbId": "677958",
-      "s": "That's On Me",
-      "a": "Yella Beezy",
-      "spotifyUrl": "https://open.spotify.com/track/6fhnenGUf7siyZK3twLRuc",
-      "p": "",
-      "id": "6fhnenGUf7siyZK3twLRuc",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ead2462e6feb74eed07883d7",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "CoreySeager",
-      "t": "rangers",
-      "mlbId": "608369",
-      "s": "God im tired",
-      "a": "Ashvileriot",
-      "spotifyUrl": "https://open.spotify.com/track/167MBruhHSaKTTSXaak9zF",
-      "p": "",
-      "id": "167MBruhHSaKTTSXaak9zF",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733ee113eaa4d52565a102efbc",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
-    },
-    {
-      "n": "ColeWinn",
-      "t": "rangers",
-      "mlbId": "668390",
-      "s": "Heads Will Roll - A-Trak Remix",
-      "a": "Yeah Yeah Yeahs",
-      "spotifyUrl": "https://open.spotify.com/track/2idmlkd8oUaQvYEtINpLBX",
-      "p": "",
-      "id": "2idmlkd8oUaQvYEtINpLBX",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f20af84f025b9870f1877603",
-      "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JonathanAranda",
@@ -2121,7 +1836,7 @@
       "id": "2SkB7jADnfiWH8qAE9H8cO",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2735ffe63ab6e8a3f6f5653d188",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BryanBaker",
@@ -2134,7 +1849,7 @@
       "id": "5UqCQaDshqbIk3pkhy4Pjg",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273ffb343926530168be4724dd4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JoeBoyle",
@@ -2147,7 +1862,7 @@
       "id": "2GCYlHf2CHjqgi8ikhUT8Y",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273cf47eb0e24bcdca15aec2d40",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JuniorCaminero",
@@ -2160,7 +1875,7 @@
       "id": "5nJaS3PEpyPfaWiLxIGtRX",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739a5ca92aab056506d2b44316",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GarrettCleavinger",
@@ -2173,7 +1888,7 @@
       "id": "6Xy7bkDe5xz2f7vtlUIjQE",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e1813b0ce32dab08c3259ad8",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JonnyDeLuca",
@@ -2186,7 +1901,7 @@
       "id": "30nSDFwnTjVweKupURDK1g",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2738b048b6486231cca4766a076",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "YandyDíaz",
@@ -2199,7 +1914,7 @@
       "id": "0P5jGd8WjbisrkskU4bqQI",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d33619cbc8a147915f0bc748",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MasonEnglert",
@@ -2212,7 +1927,7 @@
       "id": "7anCH1IPfW8Jsjhw5ZViuN",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273dbcdfcf727f924f476bda1b2",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "LiamHicks",
@@ -2225,7 +1940,7 @@
       "id": "2bLqfJjuC5syrsgDsZfGmn",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734ed674ab91bdc566534f9285",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GriffinJax",
@@ -2238,7 +1953,7 @@
       "id": "2OOcagX0sr4SQuBbHJkE5I",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27317e1907923e91181f38290ac",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KevinKelly",
@@ -2251,7 +1966,7 @@
       "id": "2m1hi0nfMR9vdGC8UcrnwU",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736da502e35a7a3e48de2b0f74",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ChristianKoss",
@@ -2264,7 +1979,7 @@
       "id": "2Ty7EDf9XLYzEUqEIwJfDC",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736de4e4aeed026242fae9e56a",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "StevenMatz",
@@ -2277,7 +1992,7 @@
       "id": "12WiGqEs3t5hrzBJTe1K0P",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27317e1907923e91181f38290ac",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ShaneMcClanahan",
@@ -2290,7 +2005,7 @@
       "id": "2OKpPObai8zENmFKSy0C7M",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b6a42352bedc524d8faa0ff9",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JacobMelton",
@@ -2303,7 +2018,7 @@
       "id": "0wvIGFIgbyz4JNwQhZgTv2",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732d1447994ec24301429681cb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "VictorMesa Jr.",
@@ -2316,7 +2031,7 @@
       "id": "0jXp2fCV6jcHEn3ZIgL4NX",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27382014f9335233c29b9ba3491",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RichiePalacios",
@@ -2329,7 +2044,7 @@
       "id": "2yxMDNWlGtsTes4Jbrddoi",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27335f50801837199889efde8d5",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RyanPepiot",
@@ -2342,7 +2057,7 @@
       "id": "45HAjqRWiNv6mMPw4NvZrU",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273bce034d651da4d21e43c8a19",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "KennyPiper",
@@ -2355,7 +2070,7 @@
       "id": "3Y92OZ52FYwlIaeA3dMcCD",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e748816bc030ae86a975f3bb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "DrewRasmussen",
@@ -2368,7 +2083,7 @@
       "id": "30HCB1FoE77IfGRyNv4eFq",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273e175a19e530c898d167d39bf",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ManuelRodríguez",
@@ -2381,7 +2096,7 @@
       "id": "2yBs1afEdWtCAomkXuuG5x",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27359c6d8ddfb6b83bad39be3a8",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ChandlerSimpson",
@@ -2394,7 +2109,7 @@
       "id": "5f4Hy5mw5SRaUgXX9c6P5S",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f46a9ad551acbdab8f72fd89",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JackSuwinski",
@@ -2407,7 +2122,7 @@
       "id": "0bAWhaY0GaTtAOaLWZbdyQ",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27392e7b0b7e4b6e24f0114b261",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "EdwinUceta",
@@ -2420,7 +2135,7 @@
       "id": "057OPzHcfKN8SevFtsyv5v",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27344d546d20a087cd6aca5b670",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RyanVilade",
@@ -2433,7 +2148,7 @@
       "id": "3U5JVgI2x4rDyHGObzJfNf",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273b337e1ca6629a53c66a3b0d4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TaylorWalls",
@@ -2446,7 +2161,7 @@
       "id": "0r2Bul2NuCViraT2zX1l5j",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733ba0e7112f965bfda72b1c5b",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "TylerWells",
@@ -2459,7 +2174,7 @@
       "id": "0Rxgdpe1zgZ6ZzHgxSaYEJ",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2736c043a70edf4e0d2ae4e8fa5",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CarsonWilliams",
@@ -2472,7 +2187,7 @@
       "id": "4Nh7Umpl8YPFPcggcby6JW",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734699b5cefc4ea67c17743346",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BenWilliamson",
@@ -2485,7 +2200,7 @@
       "id": "6guWjUuNYziyNXgjFo1IpF",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273493d0a872c97a661b9606e62",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BrennanBernardino",
@@ -2498,7 +2213,7 @@
       "id": "3GoYJXn2rVzbMRE4iLiUYc",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2739eaf7ba467394c19043d19f1",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "LuisCastillo",
@@ -2511,7 +2226,7 @@
       "id": "5dSWNkk66Gez4AM1kpZPiu",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273bc308b81b82fc8baf8f26617",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "WilliCastro",
@@ -2524,7 +2239,7 @@
       "id": "2gSp6tEBy9Se20QnUP0L2f",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2733d0de5b18121c3b18f46c570",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "WilliCastro",
@@ -2537,7 +2252,7 @@
       "id": "1z667LebVh3DtYNrVJEao0",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d365183f20a7edea176cf4c2",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "WilliCastro",
@@ -2550,7 +2265,7 @@
       "id": "057OPzHcfKN8SevFtsyv5v",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27344d546d20a087cd6aca5b670",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ChaseLee",
@@ -2563,7 +2278,7 @@
       "id": "5TdxgYYDfgSmwXMQxy5vVC",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273dbf895f32decaef75906ea84",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JakeMcCarthy",
@@ -2576,7 +2291,7 @@
       "id": "2LUuroV5qV15ty2lgPypEj",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27398aafaf1c3857969614a18c3",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ConnorNorby",
@@ -2589,7 +2304,7 @@
       "id": "38T0tPVZHcPZyhtOcCP7pF",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27304cd9a1664fb4539a55643fe",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "DavidPeterson",
@@ -2602,7 +2317,20 @@
       "id": "1ju7EsSGvRybSNEsRvc7qY",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273128450651c9f0442780d8eb8",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
+    },
+    {
+      "n": "PatrickSandoval",
+      "t": "rockies",
+      "mlbId": "663776",
+      "s": "What's the Use?",
+      "a": "Mac Miller",
+      "spotifyUrl": "https://open.spotify.com/track/2dgrYdgguVZKeCsrVb9XEs",
+      "p": "",
+      "id": "2dgrYdgguVZKeCsrVb9XEs",
+      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273175c577a61aa13d4fb4b6534",
+      "src": "mlb.com",
+      "upd": "2026-11-30"
     },
     {
       "n": "DavidBednar",
@@ -2615,7 +2343,7 @@
       "id": "1CQqupcyMg7176PPmIVmSj",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f106d873a30a31efa73f4e74",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JoséCaballero",
@@ -2628,7 +2356,7 @@
       "id": "3XYpDYOpTt7DOHDhn4LeIe",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273702c7888a15f16f521aea0bd",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "GerritCole",
@@ -2641,7 +2369,7 @@
       "id": "7MTPoaLvTBj4zv3g2w4jmS",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273f5f330d133fa3a8dd52bd1d6",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MaxFried",
@@ -2654,7 +2382,7 @@
       "id": "2JvzF1RMd7lE3KmFlsyZD8",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737f37a4001ae7d8be430bd91b",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "LuisGarcía Jr.",
@@ -2667,7 +2395,7 @@
       "id": "21vHk583nlNXmTU8B6UGj0",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273feedef770924306805b4dceb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AaronJudge",
@@ -2680,7 +2408,7 @@
       "id": "5ItzU5pBrFmRUudfr5RkJP",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27357245fdfe84f0ac5f8c10bdc",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "JonathanLoáisiga",
@@ -2693,7 +2421,7 @@
       "id": "0G21yYKMZoHa30cYVi1iA8",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27321ebf49b3292c3f0f575f0f5",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MarcoLuciano",
@@ -2706,7 +2434,7 @@
       "id": "5MxFWjuqQIsbNWbMdMdbli",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731e0950bcdb5495e2038e0d14",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "HeliotRamos",
@@ -2719,7 +2447,7 @@
       "id": "3D9d0PEHfC9PqQAwKKljDv",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273142a2d5876ed5f430f491e3c",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "CarlosRodón",
@@ -2732,7 +2460,7 @@
       "id": "0wvIGFIgbyz4JNwQhZgTv2",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2732d1447994ec24301429681cb",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "ClarkeSchmidt",
@@ -2745,7 +2473,7 @@
       "id": "4olIhlVymheWWFZmanLc84",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273444eb38698797a212de72ab8",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MaxSchuemann",
@@ -2758,7 +2486,7 @@
       "id": "2rUwQj4SWaP2anuGDtNpYR",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2734709ce353245daf6b1302f8a",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "MaxSchuemann",
@@ -2771,7 +2499,7 @@
       "id": "3jhStgnHgwPGaSyhdHuT1Z",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27377d6678d66fd48ecfed2cfe8",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "BrentSuter",
@@ -2784,7 +2512,7 @@
       "id": "7jabOJVzZKWhHZgiTlxRua",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273c49d79653037213b012c680e",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AnthonyVolpe",
@@ -2797,7 +2525,7 @@
       "id": "4qDpLaFGf5ampf2DXD2TMA",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27336b6992af3531fb34813327c",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "RyanWeathers",
@@ -2810,7 +2538,7 @@
       "id": "0bPnT6i9H1p8Vd85GS6Z7I",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b27314d09c1ad67f2028764ee0f4",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     },
     {
       "n": "AustinWells",
@@ -2823,7 +2551,7 @@
       "id": "0hCB0YR03f6AmQaHbwWDe8",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273fc4f17340773c6c3579fea0d",
       "src": "mlb.com",
-      "upd": "2026-11-29"
+      "upd": "2026-11-30"
     }
   ],
   "changes": [
@@ -2832,6 +2560,104 @@
       "team": "angels",
       "from": "El Elegido",
       "to": "Neverita",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "IvánHerrera",
+      "team": "cardinals",
+      "from": "Shook Ones, Pt. II",
+      "to": "El Hokage",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "VictorScott II",
+      "team": "cardinals",
+      "from": "Smooth Operator - Single Version",
+      "to": "Get It Sexyy",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "BryanTorres",
+      "team": "cardinals",
+      "from": "I Want It That Way",
+      "to": "Se Dejo Del Novio",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "MookieBetts",
+      "team": "dodgers",
+      "from": "Soul Survivor",
+      "to": "Put It On Da Floor Again (feat. Cardi B)",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "TeoscarHernández",
+      "team": "dodgers",
+      "from": "Zumba",
+      "to": "Ve por Tu Sueño",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "MaxMuncy",
+      "team": "dodgers",
+      "from": "Edge of Midnight (Midnight Sky Remix) (feat. Stevie Nicks)",
+      "to": "Thinkin’ Bout Me",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "OttoLopez",
+      "team": "marlins",
+      "from": "Me Gusta",
+      "to": "Bing Bong",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "EuryPérez",
+      "team": "marlins",
+      "from": "Lo Que Te Killa",
+      "to": "Tu No Vive Asi (feat. Mambo Kingz & DJ Luian)",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "JavierSanoja",
+      "team": "marlins",
+      "from": "Eto No Se Sabe Donde Vayas A Parar",
+      "to": "Una Chica Good Good",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "FranciscoLindor",
+      "team": "mets",
+      "from": "Ain't No Mountain High Enough",
+      "to": "My Girl",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "WilliCastro",
+      "team": "rockies",
+      "from": "Dembere",
+      "to": "Porón Pompón",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "WilliCastro",
+      "team": "rockies",
+      "from": "Dembere",
+      "to": "All the Above (feat. T-Pain)",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "MaxSchuemann",
+      "team": "yankees",
+      "from": "Word on the Streets",
+      "to": "Self-Made",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "OswaldPeraza",
+      "team": "angels",
+      "from": "El Elegido",
+      "to": "Neverita",
       "date": "2026-11-29"
     },
     {
@@ -3428,104 +3254,6 @@
       "from": "Ain't No Mountain High Enough",
       "to": "My Girl",
       "date": "2026-11-25"
-    },
-    {
-      "player": "JakeBurger",
-      "team": "rangers",
-      "from": "Family Tradition",
-      "to": "Back On My BS",
-      "date": "2026-11-25"
-    },
-    {
-      "player": "DaneMyers",
-      "team": "reds",
-      "from": "Still Tippin' (feat. Slim Thug and Paul Wall)",
-      "to": "Tops Drop",
-      "date": "2026-11-25"
-    },
-    {
-      "player": "WilliCastro",
-      "team": "rockies",
-      "from": "Dembere",
-      "to": "Porón Pompón",
-      "date": "2026-11-25"
-    },
-    {
-      "player": "WilliCastro",
-      "team": "rockies",
-      "from": "Dembere",
-      "to": "All the Above (feat. T-Pain)",
-      "date": "2026-11-25"
-    },
-    {
-      "player": "MaxSchuemann",
-      "team": "yankees",
-      "from": "Word on the Streets",
-      "to": "Self-Made",
-      "date": "2026-11-25"
-    },
-    {
-      "player": "OswaldPeraza",
-      "team": "angels",
-      "from": "El Elegido",
-      "to": "Neverita",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "JoseAltuve",
-      "team": "astros",
-      "from": "Firestone",
-      "to": "Volver",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "JoshHader",
-      "team": "astros",
-      "from": "What Did I Miss?",
-      "to": "Fireman",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "BriceMatthews",
-      "team": "astros",
-      "from": "Toxic",
-      "to": "pick up the phone",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "JeremyPeña",
-      "team": "astros",
-      "from": "Just A Lil Bit",
-      "to": "My Chick Bad",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "ChristianWalker",
-      "team": "astros",
-      "from": "Lose Control",
-      "to": "I Run This - Album Version (Edited)",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "IvánHerrera",
-      "team": "cardinals",
-      "from": "Shook Ones, Pt. II",
-      "to": "El Hokage",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "VictorScott II",
-      "team": "cardinals",
-      "from": "Smooth Operator - Single Version",
-      "to": "Get It Sexyy",
-      "date": "2026-11-24"
-    },
-    {
-      "player": "BryanTorres",
-      "team": "cardinals",
-      "from": "I Want It That Way",
-      "to": "Se Dejo Del Novio",
-      "date": "2026-11-24"
     }
   ]
 }
