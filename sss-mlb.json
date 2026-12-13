@@ -728,10 +728,10 @@
       "mlbId": "665923",
       "s": "La Copa",
       "a": "Don Omar",
-      "spotifyUrl": "https://open.spotify.com/track/0sBubIMpgUJ0HvKnazilEA",
+      "spotifyUrl": "https://open.spotify.com/track/4UE4VYIuYdq7up2z6Tu0u7",
       "p": "",
-      "id": "0sBubIMpgUJ0HvKnazilEA",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2737d8587420b475a1cff51fb94",
+      "id": "4UE4VYIuYdq7up2z6Tu0u7",
+      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273df744ef00b67b1a71e87da36",
       "src": "mlb.com",
       "upd": "2026-12-12"
     },
@@ -887,7 +887,7 @@
       "spotifyUrl": "https://open.spotify.com/track/5fdNHVZHbWB1AaXk4RBGVD",
       "p": "",
       "id": "5fdNHVZHbWB1AaXk4RBGVD",
-      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273d8e0e065037b496212e554b7",
+      "artworkUrl": "https://i.scdn.co/image/ab67616d0000b273eae133b6919752b949a5da45",
       "src": "mlb.com",
       "upd": "2026-12-12"
     },
@@ -1950,6 +1950,83 @@
       "team": "angels",
       "from": "El Elegido",
       "to": "Neverita",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "MookieBetts",
+      "team": "dodgers",
+      "from": "Soul Survivor",
+      "to": "Put It On Da Floor Again (feat. Cardi B)",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "TeoscarHernández",
+      "team": "dodgers",
+      "from": "Zumba",
+      "to": "Ve por Tu Sueño",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "MaxMuncy",
+      "team": "dodgers",
+      "from": "Edge of Midnight (Midnight Sky Remix) (feat. Stevie Nicks)",
+      "to": "Thinkin’ Bout Me",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "OttoLopez",
+      "team": "marlins",
+      "from": "Me Gusta",
+      "to": "Bing Bong",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "EuryPérez",
+      "team": "marlins",
+      "from": "Lo Que Te Killa",
+      "to": "Tu No Vive Asi (feat. Mambo Kingz & DJ Luian)",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "JavierSanoja",
+      "team": "marlins",
+      "from": "Eto No Se Sabe Donde Vayas A Parar",
+      "to": "Una Chica Good Good",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "FranciscoLindor",
+      "team": "mets",
+      "from": "Ain't No Mountain High Enough",
+      "to": "My Girl",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "WilliCastro",
+      "team": "rockies",
+      "from": "Dembere",
+      "to": "Porón Pompón",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "WilliCastro",
+      "team": "rockies",
+      "from": "Dembere",
+      "to": "All the Above (feat. T-Pain)",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "MaxSchuemann",
+      "team": "yankees",
+      "from": "Word on the Streets",
+      "to": "Self-Made",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "OswaldPeraza",
+      "team": "angels",
+      "from": "El Elegido",
+      "to": "Neverita",
       "date": "2026-12-11"
     },
     {
@@ -2490,83 +2567,6 @@
       "from": "El Elegido",
       "to": "Neverita",
       "date": "2026-12-03"
-    },
-    {
-      "player": "MookieBetts",
-      "team": "dodgers",
-      "from": "Soul Survivor",
-      "to": "Put It On Da Floor Again (feat. Cardi B)",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "TeoscarHernández",
-      "team": "dodgers",
-      "from": "Zumba",
-      "to": "Ve por Tu Sueño",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "MaxMuncy",
-      "team": "dodgers",
-      "from": "Edge of Midnight (Midnight Sky Remix) (feat. Stevie Nicks)",
-      "to": "Thinkin’ Bout Me",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "OttoLopez",
-      "team": "marlins",
-      "from": "Me Gusta",
-      "to": "Bing Bong",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "EuryPérez",
-      "team": "marlins",
-      "from": "Lo Que Te Killa",
-      "to": "Tu No Vive Asi (feat. Mambo Kingz & DJ Luian)",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "JavierSanoja",
-      "team": "marlins",
-      "from": "Eto No Se Sabe Donde Vayas A Parar",
-      "to": "Una Chica Good Good",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "FranciscoLindor",
-      "team": "mets",
-      "from": "Ain't No Mountain High Enough",
-      "to": "My Girl",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "WilliCastro",
-      "team": "rockies",
-      "from": "Dembere",
-      "to": "Porón Pompón",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "WilliCastro",
-      "team": "rockies",
-      "from": "Dembere",
-      "to": "All the Above (feat. T-Pain)",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "MaxSchuemann",
-      "team": "yankees",
-      "from": "Word on the Streets",
-      "to": "Self-Made",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "OswaldPeraza",
-      "team": "angels",
-      "from": "El Elegido",
-      "to": "Neverita",
-      "date": "2026-12-02"
     }
   ]
 }
